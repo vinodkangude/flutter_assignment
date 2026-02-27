@@ -1,5 +1,6 @@
 import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_assignment/view/login_page.dart';
 import 'package:flutter_assignment/view/main_navigation.dart';
 import 'package:flutter_assignment/view/splashscreen_page.dart';
@@ -11,7 +12,7 @@ void main() async {
  
   WidgetsFlutterBinding.ensureInitialized();
   
-  
+  SystemChrome.setEnabledSystemUIMode(SystemUiMode.edgeToEdge);
   await Firebase.initializeApp(
   options: const FirebaseOptions(
     apiKey: "AIzaSyCMCd1xEuAeykOQx9aC1BVXOSZwW2C40A8",

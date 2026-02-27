@@ -62,7 +62,6 @@ Future<void> _saveTask() async {
     return Scaffold(
       appBar: AppBar(
         title: const Text("Add Task"),
-        backgroundColor: Colors.blue,
       ),
       body: Padding(
         padding: const EdgeInsets.all(16),
