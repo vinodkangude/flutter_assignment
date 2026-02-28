@@ -6,7 +6,6 @@ class AuthController {
   final FirebaseAuth _auth = FirebaseAuth.instance;
   final GoogleSignIn _googleSignIn = GoogleSignIn();
 
-  // ✅ Login Function
   Future<void> login(
       BuildContext context, String email, String password) async {
     try {
